@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Black Friday &amp; Cyber Monday Deal Finder</title>
+<meta name="description" content="53 real Black Friday and Cyber Monday deals, each checked at its store on 27 Nov 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="brand">
+    <span class="beacon" aria-hidden="true">◆</span>
+    <div>
+      <h1>Bargain Beacon</h1>
+      <p class="tagline">Black Friday &amp; Cyber Monday deals, checked by hand — not scraped, not guessed.</p>
+    </div>
+  </div>
+  <div class="stats" id="stats"></div>
+</header>
+
+<section class="controls" aria-label="Search and filters">
+  <label class="search-label">Search
+    <input id="search" type="search" placeholder="Try “AirPods”, “TV”, “Dyson”…" autocomplete="off">
+  </label>
+  <div class="selects">
+    <label>Category
+      <select id="category"></select>
+    </label>
+    <label>Store
+      <select id="store"></select>
+    </label>
+    <label>Min. discount
+      <select id="discount">
+        <option value="0">Any discount</option>
+        <option value="25">25% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Verdict
+      <select id="verdict">
+        <option value="All">All verdicts</option>
+        <option value="new-low">New lows only</option>
+        <option value="strong-plus">New lows + strong prices</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort">
+        <option value="discount">Biggest discount %</option>
+        <option value="saving">Biggest $ saving</option>
+        <option value="low">Lowest price</option>
+        <option value="high">Highest price</option>
+      </select>
+    </label>
+    <button type="button" id="clear">Clear filters</button>
+  </div>
+  <div class="chips" id="category-chips" aria-label="Filter by category"></div>
+  <p class="count" id="count-line"></p>
+</section>
+
+<main id="app" aria-live="polite"></main>
+
+<footer>
+  <h2>How these deals were checked</h2>
+  <p>Every deal on this page was found and checked by the maker on <strong>27 November 2026 (Black Friday)</strong>, reading the price at the store itself or in a deals source that names the store. Each card shows when its price was read and where. Prices change fast during the sale — always check the store page before you buy.</p>
+  <p><strong>Verdicts:</strong> <span class="verdict verdict-new-low">NEW LOW</span> — the lowest price tracked for that product. <span class="verdict verdict-strong">STRONG PRICE</span> — a deep, genuine cut. <span class="verdict verdict-routine">ROUTINE SALE</span> — a real cut, but a modest or common one. Where a ticketed “was” price looks higher than the product's usual street price, the card says so.</p>
+  <p class="fineprint">Bargain Beacon is an independent deal finder. Store names are used only to say where a deal is sold. Prices in US dollars; streaming deals are per month. Sale runs through Cyber Monday, 30 Nov 2026.</p>
+</footer>
+</body>
+</html>
